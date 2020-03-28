@@ -1,0 +1,10 @@
+# Roadmap
+- Version 0.8 - Anfang April: Die derzeit geplante Version mit einer Grundfunktionalität sollte fertig und benutzbar sein. Zumindest für Beta-Tester. Ohne Mapper allerdings. (Außer der ist erheblich leichter als ich es mir vorstelle.) Oh je, und vermutlich auch ohne alle Timer.
+- Version 0.9: Auch der Mapper ist fertig für Beta-Tests.
+- Version 1.0: Ein Großteil der Timer sind drin, "Stay at home"-Release
+
+# Feature-Ideen für zukünftige Versionen
+- Version 1.x:
+  - Anzeige von "Befindet sich im Kampf" und von "Ist durch Zaubern eingeschränkt".
+  - Anzeige weiterer Character-Daten (nach der Ergänzung von ATCP).
+
