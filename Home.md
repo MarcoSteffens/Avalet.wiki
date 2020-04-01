@@ -1,3 +1,8 @@
+# TODOs
+Sonderfälle und Probleme in der aktuellen Version:
+- Timer für Rüstungs-, Waffen- und Schildsegen scheitern an einheitlichen Trigger-Texten. Workaround einbauen.
+
+
 # Roadmap
 - Version 0.8 - Anfang April: Die derzeit geplante Version mit einer Grundfunktionalität sollte fertig und benutzbar sein. Zumindest für Beta-Tester. Ohne Mapper allerdings. (Außer der ist erheblich leichter als ich es mir vorstelle.) Oh je, und vermutlich auch ohne alle Timer.
 - Version 0.9: Auch der Mapper ist fertig für Beta-Tests.
