@@ -22,23 +22,23 @@ Auf diesem Weg kannst du **auch mehrere Module** machen: Du kopierst die Datei `
 
 Du **meldest Dich also mit diesem Profil an**. Online oder offline ist dabei egal. Und startest dann den **Modul-Manager**. Und zwar über das Symbol ```Pakete``` auf der Oberfläche. Dann öffnet sich ein Menü, und da wählst du dann ```Module```. Ich hab da mal einen Screenshot gemacht...
 
-(Screenshot01)
+[[/media/ModulInstallieren01.png|Screenshot von der Mudlet-Oberfläche mit markiertem Paket-Symbol.]]
 
 Dadurch öffnet sich der Modul-Manager. Der sieht so aus:
 
-(Screenshot02)
+[[/media/ModulInstallieren02.png|Screenshot vom Modul-Manager in Mudlet.]]
 
 Du klickst da unten auf ```Installieren```, wählst die Datei ```MyAvalon.xml``` an dem von dir gewählten Speicherort und klickst auf ```Öffnen```. Und dann ist **ganz wichtig**, dass du das **Häkchen** bei ```Synchronisieren``` setzt! Denn nur dann werden Änderungen zurück in das Modul geschrieben, wenn du das Profil speicherst. Letztlich muss es so aussehen:
 
-(Screenshot03)
+[[/media/ModulInstallieren03.png|Screenshot wieder vom Modul-Manager in Mudlet, diesmal nach der Installation von MyAvalon.]]
 
 Und wenn du jetzt mal oben in der Symbolleiste von Mudlet auf ```Trigger``` klickst...
 
-(Screenshot04)
+[[/media/ModulInstallieren04.png|Screenshot von der Symbolleiste in Mudlet mit markiertem Trigger-Symbol.]]
 
 ..., dann öffnet sich der Mudlet-Editor und du siehst darin das Modul ```MyAvalon```:
 
-(Screenshot05)
+[[/media/ModulInstallieren05.png|Screenshot vom Skript-Editor von Mudlet.]]
 
 Wenn du jetzt deine eigenen Trigger etc. per *drag and drop* in das Modul ziehst und anschließend dein Profil speicherst, dann werden deine Sachen in das Modul geschrieben. Und wenn du das Modul dann mit anderen Profilen lädst, stehen dir die Trigger etc. überall zur Verfügung.
 
