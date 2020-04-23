@@ -10,7 +10,7 @@ Zunächst musst du die Datei [MyAvalon.xml](https://github.com/MarcoSteffens/Ava
 
 Diese Datei **speicherst** du am besten irgendwo ab, wo sie sicher untergebracht ist. Denn in ihr werden nachher alle Trigger, Timer etc. gespeichert, die du in diesem Modul unterbringen willst. **Mein Vorschlag wäre, sie irgendwo in deinem Benutzerverzeichnis unterzubringen.** Aber denkbar wäre zum Beispiel auch, dass du sie in dem Verzeichnis eines Mudlet-Profils unterbringst. Wo auch immer du die Datei ablegst - Mudlet muss dort reinschreiben können.
 
-Mein Vorschlag ist außerdem, dass du diese Datei dann in ein automatisches **Backup** einschließt. Du hast doch ein automatisches Backup, oder? :) Du kennst den Spruch: "Kein Backup, kein Mitleid!" ;)
+Mein Vorschlag ist außerdem, dass du diese Datei dann in ein automatisches **Backup** einschließt. Du hast doch ein automatisches Backup, oder? :) Kein Backup, kein Mitleid!
 
 Du kannst die Datei ```MyAvalon.xml``` auch umbenennen. **Letztlich wird dein Modul so heißen wie die Datei.** (Ohne das ```.xml``` natürlich. Das darfst du auch nicht ändern.) Für diese Anleitung bleibe ich aber mal bei dem von mir gewählten Namen.
 
@@ -43,3 +43,8 @@ Und wenn du jetzt mal oben in der Symbolleiste von Mudlet auf ```Trigger``` klic
 Wenn du jetzt deine eigenen Trigger etc. per *drag and drop* in das Modul ziehst und anschließend dein Profil speicherst, dann werden deine Sachen in das Modul geschrieben. Und wenn du das Modul dann mit anderen Profilen lädst, stehen dir die Trigger etc. überall zur Verfügung.
 
 Das ganze steht und fällt im Grunde mit dem Häkchen bei Synchronisieren. Wenn du das setzt, dann werden Änderungen zurück in das Modul geschrieben. Und die anderen Profile, die das Modul verwenden, haben diese Änderungen dann nach dem nächsten Neustart von Mudlet auch. Wenn du das Häkchen nicht setzt, werden deine Änderungen nicht gespeichert und sind nach einem Neustart weg.
+
+**Und absolut wichtig ist auch das Speichern immer wieder. Ich hab da mittlerweile schon so einiges mehrfach machen müssen. Wichtig ist sowohl das "Item" zu speichern (denn dadurch werden die Änderungen erst lokal übernommen) und dann auch das "Profil" zu speichern (denn dadurch werden die Änderungen in das Modul zurückgeschrieben).** Hier nochmal als Bild:
+
+
+[[/media/ModulInstallieren06.png|Speichern ist wichtig!.]]
