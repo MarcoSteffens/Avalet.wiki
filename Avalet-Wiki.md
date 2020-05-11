@@ -2,6 +2,8 @@ Willkommen im Avalet-Wiki!
 
 Hier gibt es ein paar Informationen für Spieler und für (angehende) Entwickler von Avalet. Außerdem hab ich hier den administrativen Teil dieses Projektes beschrieben, also im Wesentlichen die Konfiguration das Github-Projektes.
 
+Mit Hilfe dieser Dokumentation sollte es möglich sein, das Projekt auch dann weiter zu führen, wenn ich mal das Interesse verloren habe. Das ist zumindest das Ziel.
+
 - Benutzerdoku
   - Was ist Avalet
   - Installation
