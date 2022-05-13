@@ -1,8 +1,10 @@
-Das MyAvalon-Modul ist eigentlich nur ein fast leeres Modul für Mudlet. Das heißt, abgesehen von ein oder zwei Beispiel-Triggern etc. legt es eigentlich nur Gruppen für Tigger, Timer, Alias, Tastenbelegungen und Skripte an. Das soll dir die Möglichkeit geben, deine eigenen Trigger etc. leichter in ein einzelnes Modul zu exportieren. Oder auch in mehrere Module, ganz wie du willst.
+Die Datei ```MyAvalon.xml```, die im Root-Verzeichnis des Avalet-Projektes liegt, ist ein eigenes **Modul** für Mudlet. Das heißt, diese Datei kann mit dem **Modul-Manager** von Mudlet geladen werden. Das Modul, das dadurch geladen wird, besteht im Wesentlichen aus *Gruppen* für Trigger, Timer, Alias, Skripte etc. Und diese Gruppen sind, abgesehen vielleicht von ein oder zwei Beispielen, leer.
 
-Anschließend hast du nämlich die Möglichkeit, dieses Modul bzw. diese Module **mit verschiedenen Mudlet-Profilen** zu verwenden. Und wenn du alles richtig installiert hast, dann kannst du in einem Profil etwas hinzufügen, löschen oder ändern, und diese **Änderungen werden dann in alle anderen Profile übertragen**. Praktisch automatisch.
+Der *Sinn* dieses Moduls ist, dass du leichter deine schon erstellten Trigger, Timer etc. exportieren kannst. Nämlich ohne dass du dich damit beschäftigen musst, wie du so ein Modul erzeugst. Du kannst einfach deine Arbeiten per *drag&drop* in das Modul *MyAvalon* ziehen, speichern - und hast damit dann alles exportiert. **WENN** du dich an die Installationsanleitung hier hältst!
 
-Wenn du dich mit Mudlet auskennst oder dich da selber einarbeiten willst, dann brauchst du "MyAvalon" natürlich nicht. Falls das aber nicht der Fall ist, nimmt dir MyAvalet diese Arbeit ab. Im folgenden Text werde ich beschreiben, wie du das Modul konkret verwendest. Also wie du es installierst und dafür sorgst, dass es sich quasi selbst aktualisiert.
+Anschließend hast du dann die Möglichkeit, dieses von dir befüllte Modul **mit verschiedenen Mudlet-Profilen** zu verwenden. Und wenn du alles richtig installiert hast, dann kannst du in einem Profil etwas hinzufügen, löschen oder ändern, und diese **Änderungen werden dann in alle anderen Profile übertragen**. Und auf die gleiche Weise kannst du auch *mehrere* eigene Module erstellen.
+
+Auf dem Rest dieser Seite werde ich beschreiben, wie du das Modul "MyAvalon" konkret verwendest. Also wie du es installierst und wie du dafür sorgst, dass es sich quasi selbst aktualisiert.
 
 ## Download
 
@@ -12,9 +14,9 @@ Diese Datei **speicherst** du am besten irgendwo ab, wo sie sicher untergebracht
 
 Mein Vorschlag ist außerdem, dass du diese Datei dann in ein automatisches **Backup** einschließt. Du hast doch ein automatisches Backup, oder? :) Kein Backup, kein Mitleid!
 
-Du kannst die Datei ```MyAvalon.xml``` auch umbenennen. **Letztlich wird dein Modul so heißen wie die Datei.** (Ohne das ```.xml``` natürlich. Das darfst du auch nicht ändern.) Für diese Anleitung bleibe ich aber mal bei dem von mir gewählten Namen.
+Du kannst die Datei ```MyAvalon.xml``` auch umbenennen. **Letztlich wird dein Modul den gleichen Namen tragen wie die Datei.** (Ohne das ```.xml``` natürlich. Das darfst du auch nicht ändern.) Für diese Anleitung bleibe ich aber mal bei dem von mir gewählten Namen "MyAvalon".
 
-Auf diesem Weg kannst du **auch mehrere Module** machen: Du kopierst die Datei ```MyAvalon.xml``` einfach und benennst sie unterschiedlich. Denkbar wäre zum Beispiel, dass du ein Modul nur für Magier-Kram haben möchtest, eins nur für Barden, ... und so weiter. Und eins für das, was deine Chars alle gemeinsam benutzen.
+Auf gleiche Weise kannst du **auch mehrere Module** machen: Du kopierst die Datei ```MyAvalon.xml``` einfach mehrfach und benennst sie unterschiedlich. Denkbar wäre zum Beispiel, dass du ein Modul nur für Magier-Kram haben möchtest, eins nur für Barden, ... und so weiter. Und eins für das, was deine Chars alle gemeinsam benutzen.
 
 ## Installation
 
@@ -40,7 +42,7 @@ Und wenn du jetzt mal oben in der Symbolleiste von Mudlet auf ```Trigger``` klic
 
 [[/media/ModulInstallieren05.png|Screenshot vom Skript-Editor von Mudlet.]]
 
-Wenn du jetzt deine eigenen Trigger etc. per *drag and drop* in das Modul ziehst und anschließend dein Profil speicherst, dann werden deine Sachen in das Modul geschrieben. Und wenn du das Modul dann mit anderen Profilen lädst, stehen dir die Trigger etc. überall zur Verfügung.
+Wenn du jetzt deine eigenen Trigger etc. per *drag and drop* in das Modul ziehst und anschließend dein Profil speicherst, dann werden deine Sachen in das Modul geschrieben. Und wenn du das Modul dann wie eben beschrieben mit *anderen* Profilen lädst, stehen dir die Trigger etc. überall zur Verfügung.
 
 Das ganze steht und fällt im Grunde mit dem Häkchen bei Synchronisieren. Wenn du das setzt, dann werden Änderungen zurück in das Modul geschrieben. Und die anderen Profile, die das Modul verwenden, haben diese Änderungen dann nach dem nächsten Neustart von Mudlet auch. Wenn du das Häkchen nicht setzt, werden deine Änderungen nicht gespeichert und sind nach einem Neustart weg.
 

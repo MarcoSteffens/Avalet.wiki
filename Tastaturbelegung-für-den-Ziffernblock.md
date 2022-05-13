@@ -3,7 +3,7 @@ Die Tasten des Ziffernblocks werden durch Avalet belegt, und zwar hauptsächlich
 ```
            +--------+--------+--------+--------+
            |        |/       |X       |-       |
-           |        | "rein" |"raus"  |"hoch"  |
+           |        |        |        |"hoch"  |
            +--------+--------+--------+--------+
            |7       |8       |9       |+       |
            |   nw   |   n    |  no    |        |
@@ -14,7 +14,7 @@ Die Tasten des Ziffernblocks werden durch Avalet belegt, und zwar hauptsächlich
            |1       |2       |3       |        |
            |   sw   |   s    |   so   |        |
            +--------+--------+--------+        |
-           |        |        |        |        |
-           |        |        |        |        |
+           |0                |        |        |
+           | "blicke gegner" |        |        |
            +--------+--------+--------+--------+
 ```
